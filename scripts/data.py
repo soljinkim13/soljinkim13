@@ -22,6 +22,7 @@ LOG = [
     ("7d2b9e1", "feat: 통역 · 영상 · 3D 실무", "gray"),
     ("c4e8a07", "feat: 업무 자동화 도구", "orange"),
     ("e91f5d3", "feat: 백엔드 · SSAFY 16기", "green"),
+    ("5b0c9a4", "feat: Bloome · Spring Boot 서버", "green"),
 ]
 
 # 표지 바로 아래 연락처: (이름, 보이는 글자, 주소)
@@ -33,6 +34,11 @@ LINKS = [
 # 대표 프로젝트. result: (앞, 강조, 뒤)
 # 카드 윗부분 그림: shot="파일명" (scripts/shots/ 안의 화면 캡처) 또는 art="kkiri|kic|automation" (직접 그린 도식)
 FEATURED = [
+    dict(name="Bloome", desc="재능과 봉사 단체를 잇는 재능봉사 매칭 플랫폼", period="2026.12",
+         role="인증 · 지원 · 참여 확정", team="2인 팀 · SSAFY 최종 프로젝트",
+         tech=["openjdk:Java", "spring", "=Spring Security", "mysql", "=MyBatis"],
+         result=("정원 동시 확정 1,710건에서 정원 초과 · 데드락 ", "0건", ""),
+         shot="project-bloome.jpg"),
     dict(name="KKIRI", desc="차량 여러 대를 하나로 묶는 실시간 소통 앱", period="2026.10 – 11",
          role="백엔드 전담", team="5인 팀 · 팀장",
          tech=["typescript", "nodedotjs:Node.js", "=WebSocket", "=REST API"],
@@ -53,10 +59,6 @@ FEATURED = [
          tech=["python", "fastapi", "langchain:LangGraph", "sqlite", "kakao"],
          result=("서초구 대여처 ", "18곳", "을 조건으로 탐색, 품절이면 다시 탐색"),
          repo="https://github.com/soljinkim13/borrow-planner", shot="project-4.jpg"),
-    dict(name="KIC AI Agent", desc="위기 다음 날의 투자 판단을 돕는 에이전트 기획", period="2026.10 – 11",
-         role="조사와 기획", team="4인 팀",
-         tech=["=사례 조사", "=위기 사건 선정", "=기획서"],
-         result=("공식 문서로 시점을 확인한 위기 사건 ", "12건", " 선정"), art="kic"),
     dict(name="업무 자동화", desc="세미나 영상 더빙과 3D 데이터 가공 자동화", period="2024.11 – 2025.07",
          role="1인 개발", team="실무 · 연구소",
          tech=["python", "=Whisper", "elevenlabs", "ffmpeg", "rhinoceros:Rhino"],
@@ -69,6 +71,7 @@ MORE = [
     dict(name="틈 TEUM", desc="여행 일정 추천", team="SSAFY 관통", tech=["openjdk:Java", "spring", "=MyBatis", "mysql"], repo="https://github.com/soljinkim13/teum-enjoytrip"),
     dict(name="맛집기행", desc="맛집 정렬 추천", team="2인 팀 · 화면", tech=["javascript", "nodedotjs:Node.js", "openjdk:Java", "supabase"], repo="https://github.com/soljinkim13/matzip-trip"),
     dict(name="전기충전행", desc="충전소 안내", team="2인 팀 · 충전소", tech=["openjdk:Java", "=Swing", "=OpenAPI"], repo="https://github.com/soljinkim13/ev-charge-trip"),
+    dict(name="KIC AI Agent", desc="투자 판단 에이전트 기획", team="4인 팀 · 기획", tech=["=사례 조사", "=기획서"]),
     dict(name="SSAFY AI Challenge 2", desc="VQA 오답 분석", team="4인 팀 · 분석", tech=["python", "=VLM"]),
     dict(name="Pleos Flow", desc="차량 자동화 앱", team="개인", tech=["kotlin", "jetpackcompose:Compose"], repo="https://github.com/soljinkim13/pleos-flow"),
     dict(name="TripParty", desc="차량용 파티게임", team="개인", tech=["kotlin", "jetpackcompose:Compose"], repo="https://github.com/soljinkim13/trip-party"),
@@ -80,7 +83,7 @@ MORE = [
 # 기술 스택 (흐르는 띠에 이 순서대로 나온다)
 STACK = [
     ("언어", ["openjdk:Java", "python", "typescript", "javascript", "kotlin"]),
-    ("서버", ["spring", "fastapi", "nodedotjs:Node.js", "=WebSocket", "=MyBatis"]),
+    ("서버", ["spring", "=Spring Security", "fastapi", "nodedotjs:Node.js", "=WebSocket", "=MyBatis"]),
     ("데이터", ["mysql", "sqlite", "supabase", "=ChromaDB"]),
     ("AI", ["langchain:LangGraph", "openai", "claude", "elevenlabs"]),
     ("화면", ["react", "vuedotjs:Vue", "jetpackcompose:Compose"]),

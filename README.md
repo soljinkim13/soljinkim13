@@ -7,17 +7,17 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img src="./assets/stack-light.svg" width="100%" alt="기술 스택"></picture>
 
 <p>
-<a href="https://github.com/OKKIKKI/KKIRI"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-1-dark.svg"><img src="./assets/project-1-light.svg" width="49%" alt="KKIRI · 차량 여러 대를 하나로 묶는 실시간 소통 앱"></picture></a>
-<a href="https://github.com/soljinkim13/health-routine-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-2-dark.svg"><img src="./assets/project-2-light.svg" width="49%" alt="헬스 루틴 편집실 · 조건과 근거로 답하는 운동 RAG 서비스"></picture></a>
-<a href="https://github.com/soljinkim13/localhub"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-3-dark.svg"><img src="./assets/project-3-light.svg" width="49%" alt="LocalHub · 로그인 없이 쓰는 광주·전라 여행 정보 서비스"></picture></a>
-<a href="https://github.com/soljinkim13/borrow-planner"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-4-dark.svg"><img src="./assets/project-4-light.svg" width="49%" alt="빌려가요 · 공공 대여 방문안을 짜 주는 에이전트"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-5-dark.svg"><img src="./assets/project-5-light.svg" width="49%" alt="KIC AI Agent · 위기 다음 날의 투자 판단을 돕는 에이전트 기획"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-1-dark.svg"><img src="./assets/project-1-light.svg" width="49%" alt="Bloome · 재능과 봉사 단체를 잇는 재능봉사 매칭 플랫폼"></picture>
+<a href="https://github.com/OKKIKKI/KKIRI"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-2-dark.svg"><img src="./assets/project-2-light.svg" width="49%" alt="KKIRI · 차량 여러 대를 하나로 묶는 실시간 소통 앱"></picture></a>
+<a href="https://github.com/soljinkim13/health-routine-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-3-dark.svg"><img src="./assets/project-3-light.svg" width="49%" alt="헬스 루틴 편집실 · 조건과 근거로 답하는 운동 RAG 서비스"></picture></a>
+<a href="https://github.com/soljinkim13/localhub"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-4-dark.svg"><img src="./assets/project-4-light.svg" width="49%" alt="LocalHub · 로그인 없이 쓰는 광주·전라 여행 정보 서비스"></picture></a>
+<a href="https://github.com/soljinkim13/borrow-planner"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-5-dark.svg"><img src="./assets/project-5-light.svg" width="49%" alt="빌려가요 · 공공 대여 방문안을 짜 주는 에이전트"></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-6-dark.svg"><img src="./assets/project-6-light.svg" width="49%" alt="업무 자동화 · 세미나 영상 더빙과 3D 데이터 가공 자동화"></picture>
 </p>
 
 <sub>[LocalHub 데모 ↗](https://gwangju-jeolla-nice.netlify.app/)</sub>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/side-dark.svg"><img src="./assets/side-light.svg" width="100%" alt="그 밖의 프로젝트 · 폰스토리 메이커, 틈 TEUM, 맛집기행, 전기충전행, SSAFY AI Challenge 2, Pleos Flow, TripParty, 방 지킴이, 우리집 식재료, Pelican"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/side-dark.svg"><img src="./assets/side-light.svg" width="100%" alt="그 밖의 프로젝트 · 폰스토리 메이커, 틈 TEUM, 맛집기행, 전기충전행, KIC AI Agent, SSAFY AI Challenge 2, Pleos Flow, TripParty, 방 지킴이, 우리집 식재료, Pelican"></picture>
 
 <sub>저장소: [폰스토리 메이커](https://github.com/soljinkim13/phone-maker) · [틈 TEUM](https://github.com/soljinkim13/teum-enjoytrip) · [맛집기행](https://github.com/soljinkim13/matzip-trip) · [전기충전행](https://github.com/soljinkim13/ev-charge-trip) · [Pleos Flow](https://github.com/soljinkim13/pleos-flow) · [TripParty](https://github.com/soljinkim13/trip-party) · [방 지킴이](https://github.com/soljinkim13/what-you-doin) · [우리집 식재료](https://github.com/soljinkim13/food_manager_plus) · [Pelican](https://github.com/soljinkim13/auto-pelican)</sub>
 
